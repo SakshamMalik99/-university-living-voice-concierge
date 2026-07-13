@@ -8,13 +8,13 @@ channel is a thin adapter that feeds turns into that engine and renders the
 reply in its own format.
 
 ```
-                         ┌─────────────────────────┐
+                         ┌──────────────────────────┐
                          │   Conversation Engine    │
    Voice (Vapi) ───────► │  (conversation_engine.py)│ ───► Calendar Service
    Slack (Bolt)  ───────►│  - extracts: budget,     │ ───► Slack Service
    Email (IMAP)  ───────►│    room type, needs      │ ───► Email Service
-                         │  - decides: handoff?      │
-                         └─────────────────────────┘
+                         │  - decides: handoff?     │
+                         └──────────────────────────┘
 ```
 
 - **Voice**: Vapi assistant (ASR + TTS + Voice LLM) calls our webhook via
